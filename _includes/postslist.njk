@@ -4,7 +4,7 @@
 		{# <div class="align-middle pr-4 font-extrabold text-[13px] w-60 align-middle"> #}
 		<div id="item-anim-{{ loop.index }}" class="flex items-center mr-3">
 		<div class="w-[7px] h-[7px] mr-3 rounded-full bg-(--burnt-peach) transition-transform duration-300 group-hover:scale-220"></div>
-		<div class="whitespace-nowrap text-(--dusk-blue)">{{ post.date | readableDate("yyyy-MM-dd hh:mm:ss z") }}</div>
+		<div class="whitespace-nowrap text-(--dusk-blue) w-[200px]">{{ post.date | readableDate("yyyy-MM-dd hh:mm:ss ZZZZ") }}</div>
 
 		</div>
 		<a href="{{ post.url }}" class="postlist-link font-bold link">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a>

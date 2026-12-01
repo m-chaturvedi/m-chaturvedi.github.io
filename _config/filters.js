@@ -4,7 +4,7 @@ export default function(eleventyConfig) {
 	eleventyConfig.addFilter("readableDate", (dateObj, format, zone) => {
 		var offset = new Date().getTimezoneOffset();
 		// Formatting tokens for Luxon: https://moment.github.io/luxon/#/formatting?id=table-of-tokens
-		return DateTime.fromJSDate(dateObj).toFormat(format || "dd LLLL yyyy hh:mm:ss ZZ");
+		return DateTime.fromJSDate(dateObj).toFormat(format || "dd LLLL yyyy hh:mm:ss Z");
 	});
 
 	eleventyConfig.addFilter("htmlDateString", (dateObj) => {
