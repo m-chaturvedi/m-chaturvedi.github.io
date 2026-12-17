@@ -13,6 +13,7 @@ const title = "Mmanu Chaturvedi: Bookmarks";
 
 - Scientific American: [How Honesty Won This Economist a Nobel Prize](https://www.scientificamerican.com/article/how-the-mathematics-of-honesty-underlies-these-auctions/)
 - Cornell: [The Cornell Note Taking System](https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/)
+- Alcohol consumption and Brain Structure: [Alcohol consumption and MRI markers of brain structure and function (Fig 2)](https://pubmed.ncbi.nlm.nih.gov/35653911/)
 
 ### Philosophy
 
